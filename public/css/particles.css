@@ -1,0 +1,92 @@
+ 
+
+    body {
+      
+      background: linear-gradient(135deg, #0a0a0a, #111);
+    }
+
+    /* Moving grid background */
+   
+    @keyframes gridMove {
+      from { background-position: 0 0; }
+      to { background-position: 40px 40px; }
+    }
+
+    /* Glowing orbs */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.2;
+      z-index: -1;
+    }
+
+    .orb-1 {
+      width: 300px;
+      height: 300px;
+      background: #00ffff;
+      top: 10%;
+      left: 10%;
+    }
+
+    .orb-2 {
+      width: 350px;
+      height: 350px;
+      background: #ff00ff;
+      bottom: 10%;
+      right: 10%;
+    }
+
+    /* Particle container */
+    #particles-js {
+      position: fixed;
+      inset: 0;
+     
+      z-index: 0;
+    }
+
+    /* Portal ring */
+    .portal-ring {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 400px;
+      height: 400px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      box-shadow: 0 0 50px 15px #00ffff66, inset 0 0 30px #00ffff66;
+      pointer-events: none;
+      z-index: 1;
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.9; }
+      50% { transform: translate(-50%, -50%) scale(1.05); opacity: 1; }
+    }
+
+    /* Centered text or logo */
+    .content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+      color: #00ffff;
+      text-shadow: 0 0 15px #00ffff;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #ccc;
+      margin-top: 10px;
+    }

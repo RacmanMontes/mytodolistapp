@@ -1,0 +1,235 @@
+main {
+    width: 100%;
+}
+
+
+.container {
+   
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    
+    border-radius: 10px;
+    text-align: center;
+   justify-content: center;
+    
+     position: relative;  
+  z-index: 10; 
+}
+
+
+.filter-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 10px;
+    background-color: transparent;
+}
+
+
+.filter-section h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: aqua;
+    margin: 0;
+}
+
+
+.right-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+ .filter-form select {
+    padding: 0.4rem 0rem;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 255, 255, 0.5);
+    background-color: rgba(0, 0, 0, 0.2); 
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+
+
+.filter-form select:hover {
+    border-color: #3498db;
+}
+
+
+
+.filter-form select:focus {
+    border-color: #00ffff;
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.5);
+    outline: none;
+    background-color:transparent;
+    color: rgb(53, 229, 242);
+}
+
+
+
+.create-btn {
+    background-color: transparent;
+    border: #2ecc71 1px solid;
+    color:white;
+    padding: 6px 13px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 200;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(46, 204, 113, 0.3);
+}
+
+.create-btn:hover {
+    background-color: #2ecc71;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(46, 204, 113, 0.4);
+}
+
+
+.todo-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 15px; 
+    text-align: center;
+}
+
+
+.todo-table thead {
+    background-color: #899298;
+    color: white;
+}
+
+
+.todo-table th{
+    padding: 6px 14px; 
+    text-align: center;
+    line-height: 1.5;   
+} 
+.todo-table td {
+    padding: 14px 14px; 
+    text-align: center;
+    line-height: 1.5;   
+}
+
+
+.todo-table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s ease;
+    text-align: center;
+}
+
+.todo-table tbody tr:hover {
+   backdrop-filter: brightness(0.95);
+}
+
+
+.done {
+    color: #2ecc71;
+    font-weight: 600;
+}
+
+.ongoing {
+    color: #e67e22;
+    font-weight: 600;
+}
+
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+}
+
+.edit-btn {
+    background-color:  transparent;
+    border: 1px solid #3498db;
+    color: #3498db;
+    padding: 4px 8px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    text-align: center;
+    cursor: pointer;
+    justify-content: center;
+}
+
+.edit-btn:hover {
+    background-color: #3498db;
+    color: #fff;
+}
+
+.delete-btn {
+    background-color:   transparent;
+    border: 1px solid #e74c3c;
+    color:#e74c3c;
+   
+    padding: 6px 6px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #e74c3c;
+    color: #fff;
+}
+.edit-btn.disabled {
+  background-color: #666;
+  color: #ccc;
+  cursor: not-allowed;
+  pointer-events: none;
+  opacity: 0.6;
+  text-decoration: none;
+}
+
+
+
+@media (max-width: 768px) {
+    .filter-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .right-actions {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .filter-form select, .create-btn {
+        flex: 1;
+    }
+
+    .actions {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .edit-btn, .delete-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .todo-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
